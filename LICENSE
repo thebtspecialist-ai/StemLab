@@ -1,0 +1,54 @@
+Blesso_125
+
+## `.gitignore`
+
+```gitignore
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Model weights & artifacts
+pretrained/*.pth
+pretrained/*.pt
+models/*.joblib
+models/*.pkl
+*.pth
+*.pt
+
+# Data & outputs
+data/samples/
+stems/
+stems_live/
+*.wav
+*.flac
+*.ogg
+*.mp3
+_live_capture.wav
+live_mix.wav
+
+# Local wheels / installers
+*.whl
+*.exe
+*.msi
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Logs & temp
+*.log
+*.tmp
